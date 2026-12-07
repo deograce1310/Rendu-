@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch",
+      "Bash(python scripts/*)",
+      "Bash(python3 scripts/*)",
+      "Bash(python -c *)",
+      "Bash(python3 -c *)",
+      "Read(data/**)",
+      "Write(data/**)",
+      "Edit(data/**)",
+      "mcp__playwright"
+    ]
+  },
+  "enabledMcpjsonServers": ["playwright"]
+}
