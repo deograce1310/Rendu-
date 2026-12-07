@@ -81,3 +81,19 @@ En mode TEST, titre : `# PARIS FICTIFS — NE PAS JOUER`. En mode RÉEL : `# Fic
 ## Mode RÉEL / TEST
 Le mode est dans `data/config.md`. Ne **jamais** changer de mode sans l'accord explicite de
 l'utilisateur. Si la bankroll a baissé de 20 % depuis son plus haut, proposer une pause d'une semaine.
+
+## Exécution dans le cloud (claude.ai/code)
+L'utilisateur lance tout depuis l'interface cloud de Claude Code. Le conteneur est **éphémère** :
+- **À la fin de chaque commande** (/slate, /slate-rapide, /cotes, /check, /cloture, /bilan) :
+  `git add data/ && git commit -m "<commande> AAAA-MM-JJ" && git push`, sinon `bets.csv`
+  et les rapports sont perdus quand la session se ferme.
+- Au début de chaque commande : `git pull` pour récupérer l'historique le plus récent.
+- Réseau : seuls les sites autorisés dans l'environnement « Rendu- (Agence NBA Value) »
+  s'ouvrent. Si un site est refusé par le proxy, le dire et proposer de l'ajouter à l'environnement.
+- **nba.com bloque les serveurs (erreur 403)** : pour les blessures, utiliser official.nba.com
+  (rapport PDF sur ak-static.cms.nba.com), ESPN et Rotowire ; pour les stats avancées,
+  Basketball-Reference et Dunks & Threes.
+- Si le serveur MCP Playwright n'est pas chargé, utiliser Chromium via un script Node
+  (`require('playwright')`, `chromium.launch()`) en lecture seule, écrit dans le dossier temporaire.
+- Le serveur ne voit pas l'écran de l'utilisateur : pour les cotes 1xBet de son compte
+  (ou si la page 1xBet ne charge pas), demander une capture d'écran collée dans le chat (/cotes).
