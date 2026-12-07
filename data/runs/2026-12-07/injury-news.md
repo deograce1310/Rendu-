@@ -63,3 +63,34 @@ Les heures exactes ne sont pas publiées par les sources consultées ; les estim
 ## À faire
 - Relire le rapport officiel dès sa publication (hôtes official.nba.com et ak-static.cms.nba.com à autoriser) et relancer /check ~30-45 min avant les matchs.
 - Dès que odds-scout.md existe, requalifier DÉJÀ INTÉGRÉE / FRAÎCHE avec l'heure du dernier mouvement de ligne.
+
+---
+## MISE À JOUR — Rapport officiel NBA (11:15 AM ET = 17:15 UTC+1)
+Source : https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_11_15AM.pdf
+(fourni par l'utilisateur, téléchargé à 17:27 UTC+1 ; dernière version disponible à 17:28 UTC+1 ;
+texte intégral : `rapport-officiel-11h15ET.txt`). Le rapport officiel prime sur ESPN/Rotowire.
+
+| Match (UTC+1) | Joueur | Équipe | Statut officiel | Raison | Changement vs ESPN/Rotowire |
+|---|---|---|---|---|---|
+| MIA@IND 01:00 | Giannis Antetokounmpo | MIA | Questionable | orteil gauche | confirmé |
+| MIA@IND | Pelle Larsson | MIA | **Probable** | entorse cheville droite | **amélioré** (était Questionable) |
+| MIA@IND | Furphy / Q. Jackson / Sheppard | IND | Out | — | confirmé |
+| CHA@TOR 01:30 | Coby White | CHA | Questionable | lombaires | confirmé |
+| CHA@TOR | Kon Knueppel | CHA | Out | ischio-jambier | confirmé |
+| CHA@TOR | RJ Barrett | TOR | Questionable | retour à la compétition | confirmé |
+| CHA@TOR | Kawhi Leonard / Jackson-Davis | TOR | Out | — | confirmé |
+| BKN@CHI 02:00 | Egor Demin | BKN | Probable | dos | confirmé |
+| BKN@CHI | Traore / Wagner | BKN | Out | — | confirmé |
+| BKN@CHI | Norman Powell | CHI | Doubtful | ischio-jambier | confirmé |
+| BKN@CHI | Caleb Wilson | CHI | Out | métacarpe | confirmé |
+| GSW@NOP 02:00 | **Stephen Curry** | GSW | **Questionable** | **déchirure oblique droit** | confirmé (motif précisé) |
+| GSW@NOP | Butler / Moody / Payton II / Porzingis | GSW | Out | — | confirmé |
+| GSW@NOP | Bennedict Mathurin | NOP | Questionable | fasciite plantaire | confirmé |
+| GSW@NOP | Karlo Matkovic | NOP | Probable | Achille | confirmé |
+
+**Timing :** rapport publié à 17:15 UTC+1, cotes Pinnacle relevées vers 17:20 UTC+1 →
+toutes ces infos sont **DÉJÀ INTÉGRÉES** par le marché. Aucune info FRAÎCHE → aucun ajustement de proba.
+
+**Joueurs incertains (décision attendue ~30 min avant le match, UTC+1) :**
+Giannis (≈ 00:30), White et Barrett (≈ 01:00), Curry et Mathurin (≈ 01:30), Powell (Doubtful, ≈ 01:30).
+Prochaines versions du rapport à relire au /check.
