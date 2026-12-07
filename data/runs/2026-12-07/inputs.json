@@ -1,0 +1,302 @@
+{
+  "_commentaire": "Cotes de référence Pinnacle (relevées ~17:20 UTC+1, API publique). Cotes 1xBet NON RELEVÉES : page 1xBet affichée sans marchés dans le conteneur, capture nécessaire (/cotes). Lignes principales uniquement (isAlternate=false). Handicap (type spread) : ligne = handicap du domicile.",
+  "date": "2026-12-07",
+  "mode": "RÉEL",
+  "bankroll": 50000,
+  "devise": "FCFA",
+  "matchs": [
+    {
+      "id": "MIA-IND",
+      "domicile": "IND",
+      "exterieur": "MIA",
+      "heure_utc1": "01:10",
+      "marches": [
+        {
+          "type": "total",
+          "ligne": 235.5,
+          "reference": {
+            "over": 1.917,
+            "under": 1.952,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "team_total",
+          "equipe": "domicile",
+          "ligne": 118.5,
+          "reference": {
+            "over": 1.893,
+            "under": 1.962,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "team_total",
+          "equipe": "exterieur",
+          "ligne": 117.5,
+          "reference": {
+            "over": 1.943,
+            "under": 1.909,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "total_1mt",
+          "ligne": 121.0,
+          "reference": {
+            "over": 1.87,
+            "under": 2.01,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "spread",
+          "ligne": -2.0,
+          "reference": {
+            "domicile": 1.952,
+            "exterieur": 1.935,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        }
+      ],
+      "stats": {
+        "domicile": {
+          "pace": 100.1,
+          "ortg": 112.1,
+          "drtg": 114.8
+        },
+        "exterieur": {
+          "pace": 101.3,
+          "ortg": 116.8,
+          "drtg": 115.4
+        },
+        "source": "Basketball-Reference saison 2026-27, 17:25 UTC+1"
+      },
+      "ajustements": {
+        "pace": 0.0,
+        "points_domicile": 0.0,
+        "points_exterieur": 0.0
+      }
+    },
+    {
+      "id": "CHA-TOR",
+      "domicile": "TOR",
+      "exterieur": "CHA",
+      "heure_utc1": "01:40",
+      "marches": [
+        {
+          "type": "total",
+          "ligne": 208.5,
+          "reference": {
+            "over": 1.926,
+            "under": 1.943,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "team_total",
+          "equipe": "domicile",
+          "ligne": 107.5,
+          "reference": {
+            "over": 1.943,
+            "under": 1.909,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "team_total",
+          "equipe": "exterieur",
+          "ligne": 101.5,
+          "reference": {
+            "over": 1.926,
+            "under": 1.926,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "total_1mt",
+          "ligne": 106.5,
+          "reference": {
+            "over": 1.847,
+            "under": 2.03,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "spread",
+          "ligne": -6.0,
+          "reference": {
+            "domicile": 1.926,
+            "exterieur": 1.962,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        }
+      ],
+      "stats": {
+        "domicile": {
+          "pace": 96.5,
+          "ortg": 115.9,
+          "drtg": 114.9
+        },
+        "exterieur": {
+          "pace": 94.2,
+          "ortg": 108.0,
+          "drtg": 116.6
+        },
+        "source": "Basketball-Reference saison 2026-27, 17:25 UTC+1"
+      },
+      "ajustements": {
+        "pace": 0.0,
+        "points_domicile": 0.0,
+        "points_exterieur": 0.0
+      }
+    },
+    {
+      "id": "GSW-NOP",
+      "domicile": "NOP",
+      "exterieur": "GSW",
+      "heure_utc1": "02:10",
+      "marches": [
+        {
+          "type": "total",
+          "ligne": 232.5,
+          "reference": {
+            "over": 1.943,
+            "under": 1.943,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "team_total",
+          "equipe": "domicile",
+          "ligne": 114.5,
+          "reference": {
+            "over": 1.885,
+            "under": 1.971,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "team_total",
+          "equipe": "exterieur",
+          "ligne": 117.5,
+          "reference": {
+            "over": 1.917,
+            "under": 1.935,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "total_1mt",
+          "ligne": 113.0,
+          "reference": {
+            "over": 1.909,
+            "under": 1.962,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "spread",
+          "ligne": 3.0,
+          "reference": {
+            "domicile": 1.943,
+            "exterieur": 1.962,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        }
+      ],
+      "stats": {
+        "domicile": {
+          "pace": 99.9,
+          "ortg": 112.3,
+          "drtg": 118.8
+        },
+        "exterieur": {
+          "pace": 97.6,
+          "ortg": 113.1,
+          "drtg": 114.0
+        },
+        "source": "Basketball-Reference saison 2026-27, 17:25 UTC+1"
+      },
+      "ajustements": {
+        "pace": 0.0,
+        "points_domicile": 0.0,
+        "points_exterieur": 0.0
+      }
+    },
+    {
+      "id": "BKN-CHI",
+      "domicile": "CHI",
+      "exterieur": "BKN",
+      "heure_utc1": "02:10",
+      "marches": [
+        {
+          "type": "total",
+          "ligne": 229.5,
+          "reference": {
+            "over": 2.02,
+            "under": 1.877,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "team_total",
+          "equipe": "domicile",
+          "ligne": 116.5,
+          "reference": {
+            "over": 1.99,
+            "under": 1.862,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "team_total",
+          "equipe": "exterieur",
+          "ligne": 113.5,
+          "reference": {
+            "over": 2.0,
+            "under": 1.855,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "total_1mt",
+          "ligne": 118.0,
+          "reference": {
+            "over": 2.0,
+            "under": 1.87,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        },
+        {
+          "type": "spread",
+          "ligne": -3.0,
+          "reference": {
+            "domicile": 1.885,
+            "exterieur": 2.02,
+            "source": "Pinnacle relevé ~17:20 UTC+1"
+          }
+        }
+      ],
+      "stats": {
+        "domicile": {
+          "pace": 101.0,
+          "ortg": 113.4,
+          "drtg": 118.8
+        },
+        "exterieur": {
+          "pace": 97.6,
+          "ortg": 112.7,
+          "drtg": 120.5
+        },
+        "source": "Basketball-Reference saison 2026-27, 17:25 UTC+1"
+      },
+      "ajustements": {
+        "pace": 0.0,
+        "points_domicile": 0.0,
+        "points_exterieur": 0.0
+      }
+    }
+  ],
+  "ligue_moyenne_ortg": 114.3
+}
