@@ -86,3 +86,22 @@ Note : aucune ligne Pinnacle de la soirée n'a été comparée à une ligne 1xBe
 
 - `/home/user/Rendu-/data/runs/2026-12-07/odds-scout.md` (ce fichier)
 - `/home/user/Rendu-/data/runs/2026-12-07/inputs.json` : blocs `reference` remplis (Pinnacle), blocs `bookmaker` absents, `stats` absents.
+
+---
+## MISE À JOUR 22:57 UTC+1 — Pinnacle (relevé via la page pinnacle.com, données du site)
+Mouvements depuis 17:20 (les nouvelles valeurs sont dans `inputs.json`, l'ancienne dans `historique_reference`) :
+- MIA@IND : total 235,5 inchangé, Over 1,917 → 1,971 (léger mouvement vers l'Under) ; Heat total 117,5 Over 1,943 → 2,02.
+- CHA@TOR : total 208,5, Over 1,926 → 1,99 (vers l'Under).
+- GSW@NOP : **total 232,5 → 235** ; Warriors 117,5 → 118,5 ; Pelicans 114,5 → 115,5 ; 1re MT 113 → 114 ; handicap GSW −3 inchangé.
+- BKN@CHI : total 229,5 → 228,5 ; **Bulls −3 : 1,885 → 1,98** ; Bulls 116,5 → 115,5 ; 1re MT 118 → 117,5.
+
+## Cotes 1xBet minimales pour un edge ≥ 3 % (calcul : 1,03 / proba no-vig Pinnacle 22:57, via value.py)
+| Match | Pari | Pinnacle | Cote 1xBet mini |
+|---|---|---|---|
+| MIA@IND | Total Under 235,5 | 1,893 | 2,02 |
+| CHA@TOR | Total 1re MT Over 106,5 | 1,870 | 1,99 |
+| CHA@TOR | Total Charlotte Over 101,5 | 1,971 | 2,11 |
+| GSW@NOP | Warriors −3 | 1,943 | 2,05 (confiance C : Curry) |
+| GSW@NOP | Total 1re MT Under 114 | 1,943 | 2,07 (confiance C : Curry) |
+Retirés de la liste de 17:20 : Total Warriors Under (ligne montée à 118,5, modèle trop éloigné),
+Bulls −3 (Powell désormais OUT, absent des stats de saison du modèle ; marché contre les Bulls).

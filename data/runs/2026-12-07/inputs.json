@@ -15,48 +15,88 @@
           "type": "total",
           "ligne": 235.5,
           "reference": {
-            "over": 1.917,
-            "under": 1.952,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.971,
+            "under": 1.893,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 235.5,
+              "over": 1.917,
+              "under": 1.952
+            }
+          ]
         },
         {
           "type": "team_total",
           "equipe": "domicile",
           "ligne": 118.5,
           "reference": {
-            "over": 1.893,
-            "under": 1.962,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.926,
+            "under": 1.926,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 118.5,
+              "over": 1.893,
+              "under": 1.962
+            }
+          ]
         },
         {
           "type": "team_total",
           "equipe": "exterieur",
           "ligne": 117.5,
           "reference": {
-            "over": 1.943,
-            "under": 1.909,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 2.02,
+            "under": 1.84,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 117.5,
+              "over": 1.943,
+              "under": 1.909
+            }
+          ]
         },
         {
           "type": "total_1mt",
-          "ligne": 121.0,
+          "ligne": 120,
           "reference": {
-            "over": 1.87,
-            "under": 2.01,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.893,
+            "under": 1.98,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 121.0,
+              "over": 1.87,
+              "under": 2.01
+            }
+          ]
         },
         {
           "type": "spread",
-          "ligne": -2.0,
+          "ligne": -2,
           "reference": {
-            "domicile": 1.952,
-            "exterieur": 1.935,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "domicile": 1.909,
+            "exterieur": 1.98,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": -2.0,
+              "domicile": 1.952,
+              "exterieur": 1.935
+            }
+          ]
         }
       ],
       "stats": {
@@ -88,48 +128,88 @@
           "type": "total",
           "ligne": 208.5,
           "reference": {
-            "over": 1.926,
-            "under": 1.943,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.99,
+            "under": 1.877,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 208.5,
+              "over": 1.926,
+              "under": 1.943
+            }
+          ]
         },
         {
           "type": "team_total",
           "equipe": "domicile",
           "ligne": 107.5,
           "reference": {
-            "over": 1.943,
-            "under": 1.909,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.962,
+            "under": 1.893,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 107.5,
+              "over": 1.943,
+              "under": 1.909
+            }
+          ]
         },
         {
           "type": "team_total",
           "equipe": "exterieur",
           "ligne": 101.5,
           "reference": {
-            "over": 1.926,
-            "under": 1.926,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.971,
+            "under": 1.885,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 101.5,
+              "over": 1.926,
+              "under": 1.926
+            }
+          ]
         },
         {
           "type": "total_1mt",
           "ligne": 106.5,
           "reference": {
-            "over": 1.847,
-            "under": 2.03,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.87,
+            "under": 2.0,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 106.5,
+              "over": 1.847,
+              "under": 2.03
+            }
+          ]
         },
         {
           "type": "spread",
-          "ligne": -6.0,
+          "ligne": -6,
           "reference": {
-            "domicile": 1.926,
-            "exterieur": 1.962,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "domicile": 1.877,
+            "exterieur": 2.01,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": -6.0,
+              "domicile": 1.926,
+              "exterieur": 1.962
+            }
+          ]
         }
       ],
       "stats": {
@@ -159,50 +239,90 @@
       "marches": [
         {
           "type": "total",
-          "ligne": 232.5,
+          "ligne": 235,
           "reference": {
-            "over": 1.943,
-            "under": 1.943,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.952,
+            "under": 1.935,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 232.5,
+              "over": 1.943,
+              "under": 1.943
+            }
+          ]
         },
         {
           "type": "team_total",
           "equipe": "domicile",
-          "ligne": 114.5,
+          "ligne": 115.5,
           "reference": {
-            "over": 1.885,
-            "under": 1.971,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.862,
+            "under": 1.99,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 114.5,
+              "over": 1.885,
+              "under": 1.971
+            }
+          ]
         },
         {
           "type": "team_total",
           "equipe": "exterieur",
-          "ligne": 117.5,
+          "ligne": 118.5,
           "reference": {
-            "over": 1.917,
-            "under": 1.935,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.935,
+            "under": 1.917,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 117.5,
+              "over": 1.917,
+              "under": 1.935
+            }
+          ]
         },
         {
           "type": "total_1mt",
-          "ligne": 113.0,
+          "ligne": 114,
           "reference": {
-            "over": 1.909,
-            "under": 1.962,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.926,
+            "under": 1.943,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 113.0,
+              "over": 1.909,
+              "under": 1.962
+            }
+          ]
         },
         {
           "type": "spread",
-          "ligne": 3.0,
+          "ligne": 3,
           "reference": {
-            "domicile": 1.943,
-            "exterieur": 1.962,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "domicile": 1.962,
+            "exterieur": 1.943,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 3.0,
+              "domicile": 1.943,
+              "exterieur": 1.962
+            }
+          ]
         }
       ],
       "stats": {
@@ -232,50 +352,90 @@
       "marches": [
         {
           "type": "total",
-          "ligne": 229.5,
+          "ligne": 228.5,
           "reference": {
-            "over": 2.02,
-            "under": 1.877,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.917,
+            "under": 1.971,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 229.5,
+              "over": 2.02,
+              "under": 1.877
+            }
+          ]
         },
         {
           "type": "team_total",
           "equipe": "domicile",
-          "ligne": 116.5,
+          "ligne": 115.5,
           "reference": {
-            "over": 1.99,
-            "under": 1.862,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.909,
+            "under": 1.943,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 116.5,
+              "over": 1.99,
+              "under": 1.862
+            }
+          ]
         },
         {
           "type": "team_total",
           "equipe": "exterieur",
           "ligne": 113.5,
           "reference": {
-            "over": 2.0,
-            "under": 1.855,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.952,
+            "under": 1.901,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 113.5,
+              "over": 2.0,
+              "under": 1.855
+            }
+          ]
         },
         {
           "type": "total_1mt",
-          "ligne": 118.0,
+          "ligne": 117.5,
           "reference": {
-            "over": 2.0,
-            "under": 1.87,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "over": 1.926,
+            "under": 1.943,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": 118.0,
+              "over": 2.0,
+              "under": 1.87
+            }
+          ]
         },
         {
           "type": "spread",
-          "ligne": -3.0,
+          "ligne": -3,
           "reference": {
-            "domicile": 1.885,
-            "exterieur": 2.02,
-            "source": "Pinnacle relevé ~17:20 UTC+1"
-          }
+            "domicile": 1.98,
+            "exterieur": 1.926,
+            "source": "Pinnacle relevé 22:57 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:20",
+              "ligne": -3.0,
+              "domicile": 1.885,
+              "exterieur": 2.02
+            }
+          ]
         }
       ],
       "stats": {

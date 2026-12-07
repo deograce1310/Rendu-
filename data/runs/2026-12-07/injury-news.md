@@ -94,3 +94,23 @@ toutes ces infos sont **DÉJÀ INTÉGRÉES** par le marché. Aucune info FRAÎCH
 **Joueurs incertains (décision attendue ~30 min avant le match, UTC+1) :**
 Giannis (≈ 00:30), White et Barrett (≈ 01:00), Curry et Mathurin (≈ 01:30), Powell (Doubtful, ≈ 01:30).
 Prochaines versions du rapport à relire au /check.
+
+---
+## MISE À JOUR — Rapport officiel NBA (04:45 PM ET = 22:45 UTC+1)
+Source : https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-07_04_45PM.pdf
+(fourni par l'utilisateur, téléchargé à 22:54 UTC+1 ; texte : `rapport-officiel-04h45PM-ET.txt`).
+
+| Match | Joueur | Équipe | 11:15 ET | **04:45 PM ET** |
+|---|---|---|---|---|
+| BKN@CHI | Norman Powell | CHI | Doubtful | **Out** |
+| BKN@CHI | Egor Demin | BKN | Probable | **Available** |
+| GSW@NOP | Bennedict Mathurin | NOP | Questionable | **Out** |
+| GSW@NOP | Karlo Matkovic | NOP | Probable | **Out** |
+| CHA@TOR | Kevin McCullar Jr. | TOR | — | Out (two-way, sans impact) |
+
+Inchangés : Curry (GSW) **Questionable** (déchirure oblique), Giannis (MIA) Questionable,
+White (CHA) Questionable, Barrett (TOR) Questionable.
+
+**Timing / marché :** Pinnacle relevé à 22:57 UTC+1 — les lignes ont déjà bougé
+(GSW@NOP total 232,5 → 235 ; BKN@CHI : Bulls −3 passé de 1,885 à 1,98, total Bulls 116,5 → 115,5).
+→ Ces infos sont **DÉJÀ INTÉGRÉES** par Pinnacle. Elles ne sont « fraîches » que si 1xBet n'a pas bougé.
