@@ -52,8 +52,8 @@ toi les ajustements validés.
 - Croiser **au moins 2 sources** par info clé ; noter **source + heure (UTC+1)** pour chaque donnée.
 - **Ouvrir les pages** (WebFetch) plutôt que se fier aux extraits de recherche.
 - Si une page ne s'affiche pas (JavaScript, blocage) → Playwright (`browser_navigate`, `browser_snapshot`).
-- **Ne jamais inventer une donnée.** Les cotes 1xBet ne sont pas relevées (mode sans capture) :
-  on publie la cote minimale à vérifier, jamais une cote 1xBet devinée.
+- **Ne jamais inventer une donnée.** Les cotes 1xBet se lisent en version mobile (`odds-scout`) ;
+  si la lecture échoue, publier la cote minimale à vérifier, jamais une cote 1xBet devinée.
 - Aucun calcul de tête : tout chiffre de proba, d'edge ou de mise vient de `scripts/value.py`.
 
 ## Économie
@@ -78,8 +78,8 @@ Giannis (Questionable) forfait de dernière minute non surveillé ; modèle (sta
 dans le bon sens sur 1 total sur 4, moins précis que le marché (16,5 pts d'erreur contre 13,9).
 1. **Liste de contrôle 1xBet** : dès que les références Pinnacle et les stats sont prêtes,
    lancer `python scripts/value.py <inputs.json> --seuils` et donner à l'utilisateur la **cote
-   1xBet minimale** par pari candidat. Il vérifie lui-même et n'envoie une capture (/cotes)
-   que pour les paris qui passent. À envoyer **avant 21 h UTC+1**.
+   1xBet minimale** par pari candidat — **seulement en secours**, si la lecture 1xBet mobile échoue.
+   À envoyer **avant 21 h UTC+1**.
 2. **Marché contre nous = écarté** : au moins 2 relevés Pinnacle (`line-watcher`, ≥ 3 h d'écart).
    Si la ligne ou la proba de référence a bougé contre la sélection (> 2 pts), le script l'écarte.
 3. **Stars incertaines** : un joueur majeur Questionable/Doubtful/GTD → `joueurs_incertains`
@@ -139,5 +139,4 @@ L'utilisateur lance tout depuis l'interface cloud de Claude Code. Le conteneur e
   Basketball-Reference et Dunks & Threes.
 - Si le serveur MCP Playwright n'est pas chargé, utiliser Chromium via un script Node
   (`require('playwright')`, `chromium.launch()`) en lecture seule, écrit dans le dossier temporaire.
-- Le serveur ne voit pas l'écran de l'utilisateur : pour les cotes 1xBet de son compte
-  (ou si la page 1xBet ne charge pas), demander une capture d'écran collée dans le chat (/cotes).
+- Ne pas demander de capture 1xBet (choix de l'utilisateur) : lire la version mobile, sinon liste de contrôle.

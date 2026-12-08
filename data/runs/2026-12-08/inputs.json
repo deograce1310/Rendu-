@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-08",
+  "mode": "RÉEL",
+  "profil": "prudent",
+  "bankroll": 50000,
+  "devise": "FCFA",
+  "ligue_moyenne_ortg": 114.3,
+  "part_1mt": 0.5,
+  "matchs": [
+    {
+      "id": "BOS-ATL",
+      "domicile": "ATL",
+      "exterieur": "BOS",
+      "heure_utc1": "01:10",
+      "joueurs_incertains": [],
+      "stats": {
+        "domicile": {
+          "pace": 100.8,
+          "ortg": 113.5,
+          "drtg": 110.2
+        },
+        "exterieur": {
+          "pace": 95.3,
+          "ortg": 116.3,
+          "drtg": 107.5
+        },
+        "source": "Basketball-Reference saison 2026-27 (relevé 2026-12-07)"
+      },
+      "ajustements": {
+        "pace": 0.0,
+        "points_domicile": 0.0,
+        "points_exterieur": 0.0,
+        "notes": "McCollum et Dort OUT depuis plusieurs jours : intégrés au marché, pas d'ajustement"
+      },
+      "marches": [
+        {
+          "type": "total",
+          "ligne": 217.5,
+          "reference": {
+            "over": 1.935,
+            "under": 1.935,
+            "source": "Pinnacle 17:16 UTC+1 (ligne alternative)"
+          },
+          "bookmaker": {
+            "over": 1.93,
+            "under": 1.93,
+            "nom": "1xBet mobile 17:16 UTC+1"
+          }
+        },
+        {
+          "type": "team_total",
+          "ligne": 106.5,
+          "reference": {
+            "over": 1.943,
+            "under": 1.909,
+            "source": "Pinnacle 17:16 UTC+1"
+          },
+          "bookmaker": {
+            "over": 1.936,
+            "under": 1.846,
+            "nom": "1xBet mobile 17:16 UTC+1"
+          },
+          "equipe": "domicile"
+        },
+        {
+          "type": "team_total",
+          "ligne": 111.5,
+          "reference": {
+            "over": 1.98,
+            "under": 1.87,
+            "source": "Pinnacle 17:16 UTC+1"
+          },
+          "bookmaker": {
+            "over": 1.936,
+            "under": 1.846,
+            "nom": "1xBet mobile 17:16 UTC+1"
+          },
+          "equipe": "exterieur"
+        },
+        {
+          "type": "spread",
+          "ligne": 5.5,
+          "reference": {
+            "domicile": 1.87,
+            "exterieur": 2.02,
+            "source": "Pinnacle 17:16 UTC+1 (ligne alternative)"
+          },
+          "bookmaker": {
+            "domicile": 1.875,
+            "exterieur": 1.988,
+            "nom": "1xBet mobile 17:16 UTC+1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "SAS-MEM",
+      "domicile": "MEM",
+      "exterieur": "SAS",
+      "heure_utc1": "03:40",
+      "joueurs_incertains": [
+        "Jerami Grant",
+        "Ty Jerome",
+        "Cedric Coward"
+      ],
+      "stats": {
+        "domicile": {
+          "pace": 97.3,
+          "ortg": 118.5,
+          "drtg": 111.0
+        },
+        "exterieur": {
+          "pace": 98.2,
+          "ortg": 119.4,
+          "drtg": 108.9
+        },
+        "source": "Basketball-Reference saison 2026-27 (relevé 2026-12-07)"
+      },
+      "ajustements": {
+        "pace": 0.0,
+        "points_domicile": 0.0,
+        "points_exterieur": 0.0
+      },
+      "marches": [
+        {
+          "type": "total",
+          "ligne": 219.5,
+          "reference": {
+            "over": 1.952,
+            "under": 1.935,
+            "source": "Pinnacle 17:16 UTC+1"
+          },
+          "bookmaker": {
+            "over": 1.945,
+            "under": 1.915,
+            "nom": "1xBet mobile 17:16 UTC+1"
+          }
+        },
+        {
+          "type": "team_total",
+          "ligne": 105.5,
+          "reference": {
+            "over": 1.943,
+            "under": 1.909,
+            "source": "Pinnacle 17:16 UTC+1"
+          },
+          "bookmaker": {
+            "over": 1.962,
+            "under": 1.823,
+            "nom": "1xBet mobile 17:16 UTC+1"
+          },
+          "equipe": "domicile"
+        },
+        {
+          "type": "team_total",
+          "ligne": 114.5,
+          "reference": {
+            "over": 1.99,
+            "under": 1.862,
+            "source": "Pinnacle 17:16 UTC+1"
+          },
+          "bookmaker": {
+            "over": 1.936,
+            "under": 1.846,
+            "nom": "1xBet mobile 17:16 UTC+1"
+          },
+          "equipe": "exterieur"
+        },
+        {
+          "type": "spread",
+          "ligne": 8.5,
+          "reference": {
+            "domicile": 1.952,
+            "exterieur": 1.952,
+            "source": "Pinnacle 17:16 UTC+1"
+          },
+          "bookmaker": {
+            "domicile": 1.915,
+            "exterieur": 1.945,
+            "nom": "1xBet mobile 17:16 UTC+1"
+          }
+        }
+      ]
+    }
+  ]
+}
