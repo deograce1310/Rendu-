@@ -36,59 +36,88 @@
         {
           "type": "total",
           "ligne": 217.5,
-          "reference": {
-            "over": 1.935,
-            "under": 1.935,
-            "source": "Pinnacle 17:16 UTC+1 (ligne alternative)"
-          },
           "bookmaker": {
-            "over": 1.93,
-            "under": 1.93,
-            "nom": "1xBet mobile 17:16 UTC+1"
+            "over": 1.977,
+            "under": 1.885,
+            "nom": "1xBet mobile 23:16 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:16",
+              "ligne": 217.5,
+              "over": 1.935,
+              "under": 1.935
+            }
+          ],
+          "reference": {
+            "over": 1.98,
+            "under": 1.893,
+            "source": "Pinnacle 23:16 UTC+1"
           }
         },
         {
           "type": "team_total",
-          "ligne": 106.5,
-          "reference": {
-            "over": 1.943,
-            "under": 1.909,
-            "source": "Pinnacle 17:16 UTC+1"
-          },
+          "ligne": 105.5,
           "bookmaker": {
-            "over": 1.936,
-            "under": 1.846,
-            "nom": "1xBet mobile 17:16 UTC+1"
+            "over": 1.846,
+            "under": 1.936,
+            "nom": "1xBet mobile 23:16 UTC+1"
           },
-          "equipe": "domicile"
+          "historique_reference": [
+            {
+              "heure": "17:16",
+              "ligne": 106.5,
+              "over": 1.943,
+              "under": 1.909
+            }
+          ],
+          "equipe": "domicile",
+          "reference": {
+            "over": 1.833,
+            "under": 2.01,
+            "source": "Pinnacle 23:16 UTC+1"
+          }
         },
         {
           "type": "team_total",
-          "ligne": 111.5,
-          "reference": {
-            "over": 1.98,
-            "under": 1.87,
-            "source": "Pinnacle 17:16 UTC+1"
-          },
+          "ligne": 110.5,
           "bookmaker": {
-            "over": 1.936,
-            "under": 1.846,
-            "nom": "1xBet mobile 17:16 UTC+1"
+            "over": 1.823,
+            "under": 1.962,
+            "nom": "1xBet mobile 23:16 UTC+1"
           },
-          "equipe": "exterieur"
+          "historique_reference": [
+            {
+              "heure": "17:16",
+              "ligne": 111.5,
+              "over": 1.98,
+              "under": 1.87
+            }
+          ],
+          "equipe": "exterieur",
+          "reference": {},
+          "notes": "pas de ligne Pinnacle identique à celle de 1xBet"
         },
         {
           "type": "spread",
           "ligne": 5.5,
-          "reference": {
-            "domicile": 1.87,
-            "exterieur": 2.02,
-            "source": "Pinnacle 17:16 UTC+1 (ligne alternative)"
-          },
           "bookmaker": {
-            "domicile": 1.875,
-            "exterieur": 1.988,
-            "nom": "1xBet mobile 17:16 UTC+1"
+            "domicile": 1.905,
+            "exterieur": 1.956,
+            "nom": "1xBet mobile 23:16 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:16",
+              "ligne": 5.5,
+              "domicile": 1.87,
+              "exterieur": 2.02
+            }
+          ],
+          "reference": {
+            "domicile": 1.877,
+            "exterieur": 2.02,
+            "source": "Pinnacle 23:16 UTC+1"
           }
         }
       ]
@@ -100,7 +129,6 @@
       "heure_utc1": "03:40",
       "joueurs_incertains": [
         "Jerami Grant",
-        "Ty Jerome",
         "Cedric Coward"
       ],
       "stats": {
@@ -119,65 +147,95 @@
       "ajustements": {
         "pace": 0.0,
         "points_domicile": 0.0,
-        "points_exterieur": 0.0
+        "points_exterieur": 0.0,
+        "notes": "Ty Jerome OUT (rapport 05:15 PM ET) : déjà intégré par Pinnacle (total 219,5→217, Spurs −8,5→−9,5) et par 1xBet"
       },
       "marches": [
         {
           "type": "total",
-          "ligne": 219.5,
-          "reference": {
-            "over": 1.952,
-            "under": 1.935,
-            "source": "Pinnacle 17:16 UTC+1"
-          },
+          "ligne": 217.5,
           "bookmaker": {
-            "over": 1.945,
-            "under": 1.915,
-            "nom": "1xBet mobile 17:16 UTC+1"
+            "over": 1.935,
+            "under": 1.925,
+            "nom": "1xBet mobile 23:16 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:16",
+              "ligne": 219.5,
+              "over": 1.952,
+              "under": 1.935
+            }
+          ],
+          "reference": {
+            "over": 1.943,
+            "under": 1.926,
+            "source": "Pinnacle 23:16 UTC+1"
           }
         },
         {
           "type": "team_total",
-          "ligne": 105.5,
-          "reference": {
-            "over": 1.943,
-            "under": 1.909,
-            "source": "Pinnacle 17:16 UTC+1"
-          },
+          "ligne": 103.5,
           "bookmaker": {
-            "over": 1.962,
-            "under": 1.823,
-            "nom": "1xBet mobile 17:16 UTC+1"
+            "over": 1.89,
+            "under": 1.89,
+            "nom": "1xBet mobile 23:16 UTC+1"
           },
-          "equipe": "domicile"
+          "historique_reference": [
+            {
+              "heure": "17:16",
+              "ligne": 105.5,
+              "over": 1.943,
+              "under": 1.909
+            }
+          ],
+          "equipe": "domicile",
+          "reference": {},
+          "notes": "pas de ligne Pinnacle identique à celle de 1xBet"
         },
         {
           "type": "team_total",
-          "ligne": 114.5,
-          "reference": {
-            "over": 1.99,
-            "under": 1.862,
-            "source": "Pinnacle 17:16 UTC+1"
-          },
+          "ligne": 113.5,
           "bookmaker": {
-            "over": 1.936,
-            "under": 1.846,
-            "nom": "1xBet mobile 17:16 UTC+1"
+            "over": 1.875,
+            "under": 1.905,
+            "nom": "1xBet mobile 23:16 UTC+1"
           },
-          "equipe": "exterieur"
+          "historique_reference": [
+            {
+              "heure": "17:16",
+              "ligne": 114.5,
+              "over": 1.99,
+              "under": 1.862
+            }
+          ],
+          "equipe": "exterieur",
+          "reference": {
+            "over": 1.862,
+            "under": 1.99,
+            "source": "Pinnacle 23:16 UTC+1"
+          }
         },
         {
           "type": "spread",
-          "ligne": 8.5,
-          "reference": {
-            "domicile": 1.952,
-            "exterieur": 1.952,
-            "source": "Pinnacle 17:16 UTC+1"
-          },
+          "ligne": 9.5,
           "bookmaker": {
-            "domicile": 1.915,
-            "exterieur": 1.945,
-            "nom": "1xBet mobile 17:16 UTC+1"
+            "domicile": 1.93,
+            "exterieur": 1.93,
+            "nom": "1xBet mobile 23:16 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:16",
+              "ligne": 8.5,
+              "domicile": 1.952,
+              "exterieur": 1.952
+            }
+          ],
+          "reference": {
+            "domicile": 2.02,
+            "exterieur": 1.893,
+            "source": "Pinnacle 23:16 UTC+1"
           }
         }
       ]

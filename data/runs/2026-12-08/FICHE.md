@@ -22,3 +22,21 @@ Celtics @ Hawks : aucun joueur majeur incertain.
 Pas de pari → pas de /check ni de /cloture nécessaires, sauf si la revérification de 23:15 trouve un pari.
 
 Aucun modèle ne garantit de gain. Ne misez que ce que vous pouvez vous permettre de perdre.
+
+---
+## Revérification 23:16 UTC+1 — toujours AUCUN PARI
+Rapport officiel 05:15 PM ET (23:15 UTC+1, `rapport-officiel-05h15PM-ET.txt`) :
+- **Ty Jerome (MEM) : OUT** (était Questionable). Grant, Coward, Pippen Jr. : toujours Questionable.
+- Hawks : Rafael Castro Questionable (two-way, sans impact). Boston : rien.
+
+Marché : Pinnacle a intégré le forfait (SAS@MEM total 219,5 → 217 ; Spurs −8,5 → −9,5) et
+**1xBet aussi** (total 217,5 ; Spurs −9,5 ; total Grizzlies 105,5 → 103,5). Pas de retard de 1xBet.
+
+| Match | Meilleure sélection | Cote 1xBet | Edge |
+|---|---|---|---|
+| Spurs @ Grizzlies (03:40) | Spurs −9,5 | 1,93 | −0,4 % |
+| Celtics @ Hawks (01:10) | Hawks +5,5 | 1,905 | −1,3 % |
+Totaux d'équipe Celtics 110,5 et Grizzlies 103,5 : pas de ligne Pinnacle identique → non évaluables.
+
+**Conclusion : aucun pari ce soir.** Pas de /check ni de /cloture nécessaires.
+Aucun modèle ne garantit de gain. Ne misez que ce que vous pouvez vous permettre de perdre.
