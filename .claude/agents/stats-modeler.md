@@ -15,7 +15,12 @@ Tu es **stats-modeler** de l'Agence NBA Value. Tout en français.
 4. **Ajustements chiffrés** (en points ou en possessions), chacun justifié par un rapport :
    absences (`injury-news.md`), fatigue (`schedule-fatigue.md`), rythme. Les absences
    « DÉJÀ INTÉGRÉES » par le marché ne changent PAS la proba de référence (seulement la projection).
-5. Remplir `stats` et `ajustements` de `data/runs/AAAA-MM-JJ/inputs.json`
+5. **Leçon du 2026-12-07** : les stats de saison seules ont donné la bonne direction sur 1 total
+   sur 4. Toujours pondérer avec les 10 derniers matchs, et retirer l'apport des joueurs OUT
+   depuis peu (le marché les intègre, le modèle doit aussi les voir, sinon il crée de faux signaux).
+   Source rapide et testée : Basketball-Reference (tableau `advanced-team` de la page de saison,
+   via Chromium) ; les 10 derniers : pages d'équipe / game logs.
+6. Remplir `stats` et `ajustements` de `data/runs/AAAA-MM-JJ/inputs.json`
    (format : `scripts/example_inputs.json`). Ne touche pas aux cotes.
 
 ## Règles

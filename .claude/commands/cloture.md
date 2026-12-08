@@ -3,6 +3,7 @@ description: Juste avant le début des matchs - relève la cote de clôture de r
 ---
 À lancer juste avant le début de chaque match (skill `clv`). $ARGUMENTS
 
+0. Délègue le relevé à `line-watcher` (mode clôture).
 1. Pour chaque pari du jour non annulé dans `data/bets.csv` dont `cote_cloture` est vide :
    relève la cote de référence (Pinnacle, sinon consensus) **même côté, même ligne**, les
    deux côtés, et calcule la cote no-vig de clôture avec `python scripts/value.py` ou un

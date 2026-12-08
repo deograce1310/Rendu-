@@ -3,6 +3,8 @@ description: Le lendemain - scores finaux, résultats, profit, CLV, ROI ; critè
 ---
 Bilan des paris (par défaut : la veille, UTC+1). $ARGUMENTS
 
+0. Délègue la collecte et le diagnostic à `results-auditor` (scores, paris réels ET liste de
+   contrôle papier, CLV, `data/suivi-modele.csv`, ce qui n'a pas marché), puis vérifie son travail.
 1. Pour chaque pari de `data/bets.csv` sans `resultat` : cherche le **score final** (NBA.com,
    ESPN — 2 sources ; box score pour les props et la 1re MT). Résultat : `gagne`, `perdu`,
    `rembourse` (push) ou `annule`.

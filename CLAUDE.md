@@ -30,12 +30,16 @@ et les captures d'écran collées par l'utilisateur. Seul code : `scripts/value.
 ## Pipeline (commande /slate)
 | Phase | Agents | Mode |
 |---|---|---|
+| 0 | `line-watcher` (1er relevé Pinnacle ~17 h) | |
 | 1 | `odds-scout`, `injury-news`, `schedule-fatigue` | en parallèle |
 | 2 | `stats-modeler`, `matchup-analyst`, `props-hunter` | en parallèle, **seulement** sur les matchs signalés intéressants en phase 1 |
 | 3 | `value-calculator` (lance `scripts/value.py`) | |
 | 4 | `devils-advocate` | verdict MAINTENIR / RÉDUIRE / ÉCARTER |
 | 5 | toi : `FICHE.md` | |
-| 6 | toi : ajout des paris dans `data/bets.csv` (colonne `mode` = TEST ou RÉEL selon config) | |
+| 6 | toi : ajout des paris dans `data/bets.csv` (colonne `mode` = TEST ou RÉEL selon config) |
+| /check | `late-news` + `line-watcher` | avant chaque match avec pari |
+| /cloture | `line-watcher` (mode clôture) | |
+| /bilan | `results-auditor` | le lendemain | |
 
 Un match est « intéressant » après la phase 1 si : 1xBet est en retard sur le marché
 (ligne ou cote), OU une info fraîche n'est pas encore intégrée, OU la fatigue est ≥ 2.
@@ -68,10 +72,34 @@ toi les ajustements validés.
 - « **Aucun pari aujourd'hui** » est une conclusion valable et fréquente.
 - Confiance : **A** = edge ≥ 6 % et info stable ; **B** = 3-6 % ; **C** = dépend d'un joueur incertain.
 
+## RÈGLES v2 (après le bilan du 2026-12-07) — pour des values plus sûres
+Constat du 7 décembre (voir `data/runs/2026-12-07/BILAN.md`) : aucune cote 1xBet obtenue ;
+Giannis (Questionable) forfait de dernière minute non surveillé ; modèle (stats de saison seules)
+dans le bon sens sur 1 total sur 4, moins précis que le marché (16,5 pts d'erreur contre 13,9).
+1. **Liste de contrôle 1xBet** : dès que les références Pinnacle et les stats sont prêtes,
+   lancer `python scripts/value.py <inputs.json> --seuils` et donner à l'utilisateur la **cote
+   1xBet minimale** par pari candidat. Il vérifie lui-même et n'envoie une capture (/cotes)
+   que pour les paris qui passent. À envoyer **avant 21 h UTC+1**.
+2. **Marché contre nous = écarté** : au moins 2 relevés Pinnacle (`line-watcher`, ≥ 3 h d'écart).
+   Si la ligne ou la proba de référence a bougé contre la sélection (> 2 pts), le script l'écarte.
+3. **Stars incertaines** : un joueur majeur Questionable/Doubtful/GTD → `joueurs_incertains`
+   du match → tous ses paris en confiance **C** ; en mode RÉEL, un pari C ne se joue **qu'après
+   le /check** qui confirme le statut (colonne « Jouer » du script).
+4. **Profil prudent** (`data/config.md`, champ `profil` de `inputs.json`) : edge ≥ **4 %**,
+   **1 u** max par pari, **3 u** max par jour — tant que l'historique compte moins de 50 paris
+   réels avec un CLV moyen positif.
+5. **Modèle = veto seulement** : il ne crée jamais un pari ; stats pondérées (saison + 10 derniers)
+   et absences longues intégrées ; suivi de son erreur dans `data/suivi-modele.csv`.
+   Paramètres (écart-type, part 1re MT) recalibrés seulement après 30 matchs suivis.
+6. **/check obligatoire** pour tout pari en RÉEL ; **/cloture** pour tout pari (sinon pas de CLV).
+7. Outils : WebFetch ne joint pas les sites depuis le serveur → `curl` / Chromium via Bash
+   (méthodes décrites dans `line-watcher`, `late-news`, `results-auditor`).
+
 ## Format de FICHE.md
 En mode TEST, titre : `# PARIS FICTIFS — NE PAS JOUER`. En mode RÉEL : `# Fiche du AAAA-MM-JJ — mode RÉEL`.
 
-1. Tableau : `Match | Marché | Ligne @ cote 1xBet | Cote de référence no-vig | Projection modèle | Edge | Mise (u et FCFA) | Confiance A/B/C | Raison`
+0. **Liste de contrôle 1xBet** (sortie de `value.py --seuils`) si les cotes 1xBet ne sont pas encore connues.
+1. Tableau : `Match | Marché | Ligne @ cote 1xBet | Cote de référence no-vig | Projection modèle | Edge | Mise (u et FCFA) | Confiance A/B/C | Jouer (oui / après /check) | Raison`
 2. Paris écartés (avec la raison).
 3. Joueurs incertains + heure de décision (UTC+1).
 4. Heure à laquelle lancer **/check** (30-45 min avant chaque match) et **/cloture**, en UTC+1.

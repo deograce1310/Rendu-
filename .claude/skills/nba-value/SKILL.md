@@ -46,3 +46,13 @@ Total 1re MT = total projeté × `part_1mt` (0,50 par défaut).
 Voir `scripts/example_inputs.json`. Types de marché : `total`, `team_total` (`equipe`:
 `domicile`/`exterieur`), `total_1mt`, `spread` (ligne = handicap de l'équipe à domicile ;
 côtés `domicile`/`exterieur`), `prop` (`projection`, `ecart_type`).
+
+## 7. Règles v2 (2026-12-08) appliquées par le script
+- `profil` dans `inputs.json` : `standard` (edge ≥ 3 %, 2 u, 5 u/jour) ou `prudent`
+  (edge ≥ 4 %, 1 u, 3 u/jour). Le profil actif est dans `data/config.md`.
+- `historique_reference` (relevés Pinnacle précédents) : si la ligne ou la proba de référence
+  a bougé **contre** la sélection (> 2 points), le pari est écarté.
+- `joueurs_incertains` (au niveau du match) : tous les paris du match passent en confiance C ;
+  en mode RÉEL, colonne « Jouer » = « après /check ».
+- `--seuils` : liste de contrôle des paris candidats avec la **cote 1xBet minimale**
+  = (1 + seuil) / proba ajustée, sans avoir besoin des cotes 1xBet.

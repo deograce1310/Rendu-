@@ -1,0 +1,5 @@
+date,match,ligne_ouverture_relevee,ligne_derniere_relevee,projection_modele,total_reel,ligne_1mt,projection_1mt,total_1mt_reel,marge_dom_modele,marge_dom_reelle
+2026-12-07,MIA-IND,235.5,235.5,232.1,248,120,116.1,144,-2.9,28
+2026-12-07,CHA-TOR,208.5,208.5,216.3,228,106.5,108.1,114,10.4,6
+2026-12-07,GSW-NOP,232.5,235,226.7,239,114,113.4,110,-4.3,-1
+2026-12-07,BKN-CHI,229.5,228.5,235.1,209,117.5,117.6,116,3.6,-27

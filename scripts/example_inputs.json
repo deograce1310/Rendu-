@@ -2,10 +2,11 @@
   "_commentaire": "EXEMPLE FICTIF pour tester value.py — ces chiffres ne sont pas de vraies cotes.",
   "date": "2026-12-07",
   "mode": "TEST",
+  "profil": "standard",
   "bankroll": 50000,
   "devise": "FCFA",
   "ligue_moyenne_ortg": 115.0,
-  "part_1mt": 0.50,
+  "part_1mt": 0.5,
   "matchs": [
     {
       "id": "BOS-NYK",
@@ -13,22 +14,69 @@
       "exterieur": "BOS",
       "heure_utc1": "01:30",
       "stats": {
-        "domicile":  {"pace": 97.5, "ortg": 118.0, "drtg": 112.5},
-        "exterieur": {"pace": 98.5, "ortg": 120.5, "drtg": 111.0}
+        "domicile": {
+          "pace": 97.5,
+          "ortg": 118.0,
+          "drtg": 112.5
+        },
+        "exterieur": {
+          "pace": 98.5,
+          "ortg": 120.5,
+          "drtg": 111.0
+        }
       },
-      "ajustements": {"pace": 0.0, "points_domicile": 0.0, "points_exterieur": 0.0},
+      "ajustements": {
+        "pace": 0.0,
+        "points_domicile": 0.0,
+        "points_exterieur": 0.0
+      },
       "marches": [
-        {"type": "total", "ligne": 224.5,
-         "reference": {"over": 1.93, "under": 1.93, "source": "Pinnacle 19:40"},
-         "bookmaker": {"over": 2.05, "under": 1.78, "nom": "1xBet"},
-         "ajustement_proba": 0.01, "info_nouvelle": true,
-         "notes": "1xBet en retard sur le mouvement 223.5 → 224.5 chez Pinnacle"},
-        {"type": "team_total", "equipe": "exterieur", "ligne": 113.5,
-         "reference": {"over": 1.90, "under": 1.96, "source": "Pinnacle 19:40"},
-         "bookmaker": {"over": 1.98, "under": 1.82, "nom": "1xBet"}},
-        {"type": "total_1mt", "ligne": 112.5,
-         "reference": {"over": 1.91, "under": 1.95, "source": "consensus"},
-         "bookmaker": {"over": 1.85, "under": 1.95, "nom": "1xBet"}}
+        {
+          "type": "total",
+          "ligne": 224.5,
+          "reference": {
+            "over": 1.93,
+            "under": 1.93,
+            "source": "Pinnacle 19:40"
+          },
+          "bookmaker": {
+            "over": 2.05,
+            "under": 1.78,
+            "nom": "1xBet"
+          },
+          "ajustement_proba": 0.01,
+          "info_nouvelle": true,
+          "notes": "1xBet en retard sur le mouvement 223.5 → 224.5 chez Pinnacle"
+        },
+        {
+          "type": "team_total",
+          "equipe": "exterieur",
+          "ligne": 113.5,
+          "reference": {
+            "over": 1.9,
+            "under": 1.96,
+            "source": "Pinnacle 19:40"
+          },
+          "bookmaker": {
+            "over": 1.98,
+            "under": 1.82,
+            "nom": "1xBet"
+          }
+        },
+        {
+          "type": "total_1mt",
+          "ligne": 112.5,
+          "reference": {
+            "over": 1.91,
+            "under": 1.95,
+            "source": "consensus"
+          },
+          "bookmaker": {
+            "over": 1.85,
+            "under": 1.95,
+            "nom": "1xBet"
+          }
+        }
       ]
     },
     {
@@ -37,26 +85,77 @@
       "exterieur": "DEN",
       "heure_utc1": "03:00",
       "stats": {
-        "domicile":  {"pace": 100.5, "ortg": 111.0, "drtg": 119.5},
-        "exterieur": {"pace": 97.0,  "ortg": 119.0, "drtg": 114.0}
+        "domicile": {
+          "pace": 100.5,
+          "ortg": 111.0,
+          "drtg": 119.5
+        },
+        "exterieur": {
+          "pace": 97.0,
+          "ortg": 119.0,
+          "drtg": 114.0
+        }
       },
-      "ajustements": {"pace": -1.0, "points_domicile": -2.5, "points_exterieur": 0.0,
-                      "notes": "Meneur titulaire UTA OUT (confirmé 18:30, après la dernière MAJ de ligne)"},
+      "ajustements": {
+        "pace": -1.0,
+        "points_domicile": -2.5,
+        "points_exterieur": 0.0,
+        "notes": "Meneur titulaire UTA OUT (confirmé 18:30, après la dernière MAJ de ligne)"
+      },
       "marches": [
-        {"type": "total", "ligne": 232.5,
-         "reference": {"over": 1.95, "under": 1.91, "source": "Pinnacle 19:45"},
-         "bookmaker": {"over": 1.80, "under": 2.04, "nom": "1xBet"},
-         "ajustement_proba": -0.02, "info_nouvelle": true},
-        {"type": "spread", "ligne": 8.5,
-         "reference": {"domicile": 1.92, "exterieur": 1.94, "source": "Pinnacle 19:45"},
-         "bookmaker": {"domicile": 1.87, "exterieur": 1.93, "nom": "1xBet"}},
-        {"type": "prop", "joueur": "Remplaçant UTA", "stat": "points", "ligne": 12.5,
-         "projection": 15.0, "ecart_type": 5.5,
-         "reference": {"over": 1.87, "under": 1.99, "source": "consensus"},
-         "bookmaker": {"over": 2.02, "under": 1.72, "nom": "1xBet"},
-         "joueur_incertain": true, "info_nouvelle": true,
-         "notes": "Minutes dépendent du statut d'un autre joueur (décision ~01:30 UTC+1)"}
-      ]
+        {
+          "type": "total",
+          "ligne": 232.5,
+          "reference": {
+            "over": 1.95,
+            "under": 1.91,
+            "source": "Pinnacle 19:45"
+          },
+          "bookmaker": {
+            "over": 1.8,
+            "under": 2.04,
+            "nom": "1xBet"
+          },
+          "ajustement_proba": -0.02,
+          "info_nouvelle": true
+        },
+        {
+          "type": "spread",
+          "ligne": 8.5,
+          "reference": {
+            "domicile": 1.92,
+            "exterieur": 1.94,
+            "source": "Pinnacle 19:45"
+          },
+          "bookmaker": {
+            "domicile": 1.87,
+            "exterieur": 1.93,
+            "nom": "1xBet"
+          }
+        },
+        {
+          "type": "prop",
+          "joueur": "Remplaçant UTA",
+          "stat": "points",
+          "ligne": 12.5,
+          "projection": 15.0,
+          "ecart_type": 5.5,
+          "reference": {
+            "over": 1.87,
+            "under": 1.99,
+            "source": "consensus"
+          },
+          "bookmaker": {
+            "over": 2.02,
+            "under": 1.72,
+            "nom": "1xBet"
+          },
+          "joueur_incertain": true,
+          "info_nouvelle": true,
+          "notes": "Minutes dépendent du statut d'un autre joueur (décision ~01:30 UTC+1)"
+        }
+      ],
+      "joueurs_incertains": []
     },
     {
       "id": "LAL-SAC",
@@ -64,13 +163,31 @@
       "exterieur": "LAL",
       "heure_utc1": "04:00",
       "stats": {
-        "domicile":  {"pace": 99.0, "ortg": 116.0, "drtg": 116.5},
-        "exterieur": {"pace": 99.5, "ortg": 115.5, "drtg": 115.0}
+        "domicile": {
+          "pace": 99.0,
+          "ortg": 116.0,
+          "drtg": 116.5
+        },
+        "exterieur": {
+          "pace": 99.5,
+          "ortg": 115.5,
+          "drtg": 115.0
+        }
       },
       "marches": [
-        {"type": "total", "ligne": 236.5,
-         "reference": {"over": 1.91, "under": 1.95, "source": "Pinnacle 19:50"},
-         "bookmaker": {"over": 2.00, "nom": "1xBet"}}
+        {
+          "type": "total",
+          "ligne": 236.5,
+          "reference": {
+            "over": 1.91,
+            "under": 1.95,
+            "source": "Pinnacle 19:50"
+          },
+          "bookmaker": {
+            "over": 2.0,
+            "nom": "1xBet"
+          }
+        }
       ]
     }
   ]
