@@ -19,6 +19,9 @@
 - 2026-12-08 : passage au profil **prudent** après le bilan du 7 décembre (règles v2). Retour au
   profil standard possible après 50 paris réels avec CLV moyen > 0, avec l'accord de l'utilisateur.
 
+- 2026-12-08 : **mode sans capture** — l'utilisateur ne fournit plus de captures 1xBet ; il joue
+  seulement si la cote 1xBet est ≥ la cote minimale de la liste de contrôle.
+
 ## Règles
 - Le passage d'un mode à l'autre ne se fait **jamais** sans l'accord explicite de l'utilisateur.
 - La bankroll est mise à jour par /bilan (bankroll actuelle = départ + profit cumulé × valeur de l'unité).

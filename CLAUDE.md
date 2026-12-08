@@ -52,8 +52,8 @@ toi les ajustements validés.
 - Croiser **au moins 2 sources** par info clé ; noter **source + heure (UTC+1)** pour chaque donnée.
 - **Ouvrir les pages** (WebFetch) plutôt que se fier aux extraits de recherche.
 - Si une page ne s'affiche pas (JavaScript, blocage) → Playwright (`browser_navigate`, `browser_snapshot`).
-- **Ne jamais inventer une donnée.** Si une cote est introuvable chez 1xBet, **demander une
-  capture d'écran** à l'utilisateur (commande /cotes) plutôt que deviner.
+- **Ne jamais inventer une donnée.** Les cotes 1xBet ne sont pas relevées (mode sans capture) :
+  on publie la cote minimale à vérifier, jamais une cote 1xBet devinée.
 - Aucun calcul de tête : tout chiffre de proba, d'edge ou de mise vient de `scripts/value.py`.
 
 ## Économie
@@ -94,6 +94,19 @@ dans le bon sens sur 1 total sur 4, moins précis que le marché (16,5 pts d'err
 6. **/check obligatoire** pour tout pari en RÉEL ; **/cloture** pour tout pari (sinon pas de CLV).
 7. Outils : WebFetch ne joint pas les sites depuis le serveur → `curl` / Chromium via Bash
    (méthodes décrites dans `line-watcher`, `late-news`, `results-auditor`).
+
+## MODE SANS CAPTURE (décision de l'utilisateur, 2026-12-08)
+L'utilisateur **n'envoie plus de captures 1xBet**. Ne plus en demander, ne plus chercher à lire 1xBet.
+- La fiche du soir = la **liste de contrôle** (`value.py --seuils`) : pour chaque pari, la **cote
+  1xBet minimale**. Règle donnée à l'utilisateur : « joue seulement si la cote 1xBet affichée est
+  ≥ la cote minimale ; sinon, passe ». Mise = celle calculée à la cote minimale (prudente).
+- Les règles v2 restent : 2 relevés Pinnacle (marché contre nous = écarté), stars incertaines =
+  « après /check », profil prudent.
+- **bets.csv** : chaque pari de la liste finale est enregistré avec `bookmaker` = `1xBet (non vérifié)`,
+  `cote_prise` = cote minimale, `resultat`/`profit_u` calculés à cette cote. Si l'utilisateur
+  dit ce qu'il a réellement joué, corriger la ligne.
+- **CLV marché** (juge principal dans ce mode) : proba no-vig Pinnacle au moment de la liste
+  comparée à la proba no-vig de clôture (`/cloture`). Positive = on a choisi le bon côté avant le marché.
 
 ## Format de FICHE.md
 En mode TEST, titre : `# PARIS FICTIFS — NE PAS JOUER`. En mode RÉEL : `# Fiche du AAAA-MM-JJ — mode RÉEL`.
