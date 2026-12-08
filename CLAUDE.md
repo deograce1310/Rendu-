@@ -96,7 +96,10 @@ dans le bon sens sur 1 total sur 4, moins précis que le marché (16,5 pts d'err
    (méthodes décrites dans `line-watcher`, `late-news`, `results-auditor`).
 
 ## MODE SANS CAPTURE (décision de l'utilisateur, 2026-12-08)
-L'utilisateur **n'envoie plus de captures 1xBet**. Ne plus en demander, ne plus chercher à lire 1xBet.
+L'utilisateur **n'envoie plus de captures 1xBet**. Ne plus en demander.
+**Mise à jour 2026-12-08 : les cotes 1xBet se lisent en VERSION MOBILE** (méthode dans `odds-scout`).
+Quand elles sont lues : calcul normal de la value avec `value.py` (vraies cotes 1xBet, heure du relevé),
+et la liste de contrôle ne sert plus que de secours si la lecture échoue.
 - La fiche du soir = la **liste de contrôle** (`value.py --seuils`) : pour chaque pari, la **cote
   1xBet minimale**. Règle donnée à l'utilisateur : « joue seulement si la cote 1xBet affichée est
   ≥ la cote minimale ; sinon, passe ». Mise = celle calculée à la cote minimale (prudente).
