@@ -40,3 +40,10 @@ Totaux d'équipe Celtics 110,5 et Grizzlies 103,5 : pas de ligne Pinnacle identi
 
 **Conclusion : aucun pari ce soir.** Pas de /check ni de /cloture nécessaires.
 Aucun modèle ne garantit de gain. Ne misez que ce que vous pouvez vous permettre de perdre.
+
+---
+## Revérification 01:00 UTC+1 (demandée par l'utilisateur) — toujours AUCUN PARI
+- Rapport officiel 07:00 PM ET (01:00 UTC+1) : Jerome OUT ; Grant, Coward, Pippen Jr. toujours Questionable.
+- Celtics @ Hawks : plus en avant-match chez 1xBet (match en cours) → non évaluable.
+- Spurs @ Grizzlies (03:40) : meilleure option Total Grizzlies Over 103,5 @ 1,936 → −1,5 % ;
+  Grizzlies +9,5 @ 1,977 → −1,6 %. Tous les marchés négatifs (`value_output-0100.json`).

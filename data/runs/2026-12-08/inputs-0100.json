@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-08",
+  "mode": "RÉEL",
+  "profil": "prudent",
+  "bankroll": 50000,
+  "devise": "FCFA",
+  "ligue_moyenne_ortg": 114.3,
+  "part_1mt": 0.5,
+  "matchs": [
+    {
+      "id": "SAS-MEM",
+      "domicile": "MEM",
+      "exterieur": "SAS",
+      "heure_utc1": "03:40",
+      "joueurs_incertains": [
+        "Jerami Grant",
+        "Cedric Coward"
+      ],
+      "stats": {
+        "domicile": {
+          "pace": 97.3,
+          "ortg": 118.5,
+          "drtg": 111.0
+        },
+        "exterieur": {
+          "pace": 98.2,
+          "ortg": 119.4,
+          "drtg": 108.9
+        },
+        "source": "Basketball-Reference saison 2026-27 (relevé 2026-12-07)"
+      },
+      "ajustements": {
+        "pace": 0.0,
+        "points_domicile": 0.0,
+        "points_exterieur": 0.0,
+        "notes": "Ty Jerome OUT (rapport 05:15 PM ET) : déjà intégré par Pinnacle (total 219,5→217, Spurs −8,5→−9,5) et par 1xBet"
+      },
+      "marches": [
+        {
+          "type": "total",
+          "ligne": 216.5,
+          "reference": {
+            "over": 1.901,
+            "under": 1.962,
+            "source": "Pinnacle 01:00 UTC+1"
+          },
+          "bookmaker": {
+            "over": 1.93,
+            "under": 1.93,
+            "nom": "1xBet mobile 01:00 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:16",
+              "ligne": 219.5,
+              "over": 1.952,
+              "under": 1.935
+            },
+            {
+              "heure": "23:16",
+              "ligne": 217.5,
+              "over": 1.943,
+              "under": 1.926
+            }
+          ]
+        },
+        {
+          "type": "team_total",
+          "ligne": 103.5,
+          "reference": {
+            "over": 1.893,
+            "under": 1.962,
+            "source": "Pinnacle 01:00 UTC+1"
+          },
+          "bookmaker": {
+            "over": 1.936,
+            "under": 1.846,
+            "nom": "1xBet mobile 01:00 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:16",
+              "ligne": 105.5,
+              "over": 1.943,
+              "under": 1.909
+            }
+          ],
+          "equipe": "domicile"
+        },
+        {
+          "type": "team_total",
+          "ligne": 113.5,
+          "reference": {
+            "over": 1.926,
+            "under": 1.926,
+            "source": "Pinnacle 01:00 UTC+1"
+          },
+          "bookmaker": {
+            "over": 1.875,
+            "under": 1.905,
+            "nom": "1xBet mobile 01:00 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:16",
+              "ligne": 114.5,
+              "over": 1.99,
+              "under": 1.862
+            },
+            {
+              "heure": "23:16",
+              "ligne": 113.5,
+              "over": 1.862,
+              "under": 1.99
+            }
+          ],
+          "equipe": "exterieur"
+        },
+        {
+          "type": "spread",
+          "ligne": 9.5,
+          "reference": {
+            "domicile": 1.962,
+            "exterieur": 1.943,
+            "source": "Pinnacle 01:00 UTC+1"
+          },
+          "bookmaker": {
+            "domicile": 1.977,
+            "exterieur": 1.885,
+            "nom": "1xBet mobile 01:00 UTC+1"
+          },
+          "historique_reference": [
+            {
+              "heure": "17:16",
+              "ligne": 8.5,
+              "domicile": 1.952,
+              "exterieur": 1.952
+            },
+            {
+              "heure": "23:16",
+              "ligne": 9.5,
+              "domicile": 2.02,
+              "exterieur": 1.893
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
